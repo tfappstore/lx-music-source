@@ -1,123 +1,38 @@
 # lx-music-source
-洛雪音乐源，内容源于网络
+洛雪音乐源，内容源于网络。已于 **2026-11-30** 完成联网探测与真实音频流抽检，剔除失效音源并合并可用音源。
 
-## 在线导入 - github加速链接
+## 在线导入列表
 
-### 星海
-```
-https://zrcdy.dpdns.org/lx/xinghai-music-sourcev3.2.22.js
-```
-### 墨澜
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js
-```
-### 独家音源
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js
-```
-### 裤佬SVIP
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/kulao/latest.js
-```
-### 念心
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js
-```
-### 全豆要
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js
-```
-### 长青SVIP
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/changqing/latest.js
-```
-### 忆音
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/yiyin/latest.js
-```
-### 音乐下载器
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/xiazaiqi/latest.js
-```
+> 说明：`✅` 表示支持该平台，`❌` 表示不支持该平台。
 
-<!-- ### SixYin
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/sixyin/latest.js
-```
-### Flower
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/flower/latest.js
-```
-### ikun
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/ikun/latest.js
-```
-### Grass
-```
-https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/grass/latest.js
-``` -->
-
-
-## 在线导入 - 原始链接
-
-### 星海
-```
-https://zrcdy.dpdns.org/lx/xinghai-music-sourcev3.2.22.js
-```
-### 墨澜
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js
-```
-### 独家音源
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js
-```
-### 裤佬SVIP
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kulao/latest.js
-```
-### 念心
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js
-```
-### 全豆要
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js
-```
-### 长青SVIP
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/changqing/latest.js
-```
-### 忆音
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yiyin/latest.js
-```
-### 音乐下载器
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xiazaiqi/latest.js
-```
-
-
-<!-- ### SixYin
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/sixyin/latest.js
-```
-### Flower
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/flower/latest.js
-```
-### ikun
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/ikun/latest.js
-```
-### Grass
-```
-https://raw.githubusercontent.com/tfappstore/lx-music-source/main/grass/latest.js
-``` -->
+| 音源名称及版本 | 平台支持情况 | 加速链接 | 原始链接 |
+| --- | --- | --- | --- |
+| **fish_music** (`1.9.0`) | KW ✅ / KG ✅ / QQ ✅ / NE ✅ / MG ✅ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js) |
+| **Hei Music聚合源** (`v2.2.2-261031-fix`) | KW ✅ / KG ❌ / QQ ✅ / NE ✅ / MG ✅ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js) |
+| **墨澜音乐源** (`2.3.0`) | KW ✅ / KG ✅ / QQ ✅ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js) |
+| **星海音乐源** (`v3.2.22`) | KW ✅ / KG ✅ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js) |
+| **杰翔聚合音源** (`2.3.0`) | KW ✅ / KG ❌ / QQ ✅ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js) |
+| **K×H测试** (`1.7.17`) | KW ✅ / KG ✅ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js) |
+| **独家音源** (`8`) | KW ✅ / KG ✅ / QQ ✅ / NE ❌ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js) |
+| **Hello World** (`260925`) | KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ✅ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js) |
+| **轻量音源** (`2.1.0`) | KW ✅ / KG ❌ / QQ ✅ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js) |
+| **stellarwave** (`3.2.0`) | KW ❌ / KG ❌ / QQ ✅ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js) |
+| **lx-animemusic** (`3.0.1`) | KW ❌ / KG ✅ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js) |
+| **lx-玉宁熙** (`1.2.2`) | KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js) |
+| **安妮独家音源** (`5`) | KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js) |
+| **aya** (`1.0.2`) | KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js) |
+| **gdstudio音乐源** (`1.0.1`) | KW ❌ / KG ✅ / QQ ❌ / NE ❌ / MG ✅ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js) |
+| **西瓜聚合源** (`1.40`) | KW ❌ / KG ❌ / QQ ✅ / NE ❌ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js) |
+| **收集の聚合接口** (`1.0.0-beta`) | KW ❌ / KG ❌ / QQ ✅ / NE ❌ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js) |
+| **稳定版音源** (`1.0.3`) | KW ❌ / KG ❌ / QQ ✅ / NE ❌ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js) |
+| **念心** (`1.0.1`) | KW ✅ / KG ❌ / QQ ❌ / NE ❌ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js) |
+| **全豆要** (`9.7`) | KW ✅ / KG ❌ / QQ ❌ / NE ❌ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js) |
+| **非常刀** (`5`) | KW ❌ / KG ❌ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js) |
+| **统一音乐源** (`1.0.0`) | KW ❌ / KG ❌ / QQ ❌ / NE ✅ / MG ❌ | [ghproxy](https://ghproxy.NEt/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js) | [raw](https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js) |
 
 ### 其他加速站点
 
-当以上链接无法访问时，可将连接开头的 `https://ghproxy.net/` 替换为下边任一地址，然后重试。
+当以上链接无法访问时，可将连接开头的 `https://ghproxy.NEt/` 替换为下边任一地址，然后重试。
 
 - https://gh.llkk.cc/
 - https://github.moeyy.xyz/
