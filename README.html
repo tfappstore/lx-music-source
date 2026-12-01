@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>lx-music-source</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --border: #d1d9e0;
+    --subtle: #f6f8fa;
+    --link: #0969da;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8b949e;
+      --border: #30363d;
+      --subtle: #161b22;
+      --link: #4493f8;
+    }
+  }
+  body {
+    margin: 0;
+    padding: 32px 20px;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  h1, h2, h3 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  h1 { font-size: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  h2 { font-size: 1.4rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+  h3 { font-size: 1.15rem; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: var(--subtle);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+  }
+  blockquote {
+    margin: 12px 0;
+    padding: 8px 16px;
+    border-left: 4px solid var(--border);
+    color: var(--muted);
+    background: var(--subtle);
+    border-radius: 0 6px 6px 0;
+  }
+  blockquote p { margin: 0; }
+  .table-wrap { overflow-x: auto; margin: 16px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  th, td {
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    text-align: left;
+    white-space: nowrap;
+  }
+  th { background: var(--subtle); font-weight: 600; }
+  tr:nth-child(even) td { background: color-mix(in srgb, var(--subtle) 50%, transparent); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>lx-music-source</h1>
+<p>洛雪音乐源，内容源于网络。已于 <strong>2026-11-30</strong> 完成联网探测与真实音频流抽检，剔除失效音源并合并可用音源。</p>
+<h2>在线导入列表</h2>
+<blockquote><p>说明：<code>✅</code> 表示支持该平台，<code>❌</code> 表示不支持该平台。</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>音源名称及版本</th><th>平台支持情况</th><th>加速链接</th><th>原始链接</th></tr></thead><tbody><tr><td><strong>fish_music</strong> (<code>1.9.0</code>)</td><td>KW ✅ / KG ✅ / QQ ✅ / NE ✅ / MG ✅</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>Hei Music聚合源</strong> (<code>v2.2.2-261031-fix</code>)</td><td>KW ✅ / KG ❌ / QQ ✅ / NE ✅ / MG ✅</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>墨澜音乐源</strong> (<code>2.3.0</code>)</td><td>KW ✅ / KG ✅ / QQ ✅ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>星海音乐源</strong> (<code>v3.2.22</code>)</td><td>KW ✅ / KG ✅ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>杰翔聚合音源</strong> (<code>2.3.0</code>)</td><td>KW ✅ / KG ❌ / QQ ✅ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>K×H测试</strong> (<code>1.7.17</code>)</td><td>KW ✅ / KG ✅ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>独家音源</strong> (<code>8</code>)</td><td>KW ✅ / KG ✅ / QQ ✅ / NE ❌ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>Hello World</strong> (<code>260925</code>)</td><td>KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ✅</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>轻量音源</strong> (<code>2.1.0</code>)</td><td>KW ✅ / KG ❌ / QQ ✅ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>stellarwave</strong> (<code>3.2.0</code>)</td><td>KW ❌ / KG ❌ / QQ ✅ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>lx-animemusic</strong> (<code>3.0.1</code>)</td><td>KW ❌ / KG ✅ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>lx-玉宁熙</strong> (<code>1.2.2</code>)</td><td>KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>安妮独家音源</strong> (<code>5</code>)</td><td>KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>aya</strong> (<code>1.0.2</code>)</td><td>KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>gdstudio音乐源</strong> (<code>1.0.1</code>)</td><td>KW ❌ / KG ✅ / QQ ❌ / NE ❌ / MG ✅</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>西瓜聚合源</strong> (<code>1.40</code>)</td><td>KW ❌ / KG ❌ / QQ ✅ / NE ❌ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>收集の聚合接口</strong> (<code>1.0.0-beta</code>)</td><td>KW ❌ / KG ❌ / QQ ✅ / NE ❌ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>稳定版音源</strong> (<code>1.0.3</code>)</td><td>KW ❌ / KG ❌ / QQ ✅ / NE ❌ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>念心</strong> (<code>1.0.1</code>)</td><td>KW ✅ / KG ❌ / QQ ❌ / NE ❌ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>全豆要</strong> (<code>9.7</code>)</td><td>KW ✅ / KG ❌ / QQ ❌ / NE ❌ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>非常刀</strong> (<code>5</code>)</td><td>KW ❌ / KG ❌ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js" target="_blank" rel="noopener">raw</a></td></tr><tr><td><strong>统一音乐源</strong> (<code>1.0.0</code>)</td><td>KW ❌ / KG ❌ / QQ ❌ / NE ✅ / MG ❌</td><td><a href="https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js" target="_blank" rel="noopener">ghproxy</a></td><td><a href="https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js" target="_blank" rel="noopener">raw</a></td></tr></tbody></table></div>
+<h3>其他加速站点</h3>
+<p>当以上链接无法访问时，可将连接开头的 <code>https://ghproxy.NEt/</code> 替换为下边任一地址，然后重试。</p>
+<ul><li><a href="https://gh.llkk.cc/" target="_blank" rel="noopener">https://gh.llkk.cc/</a></li><li><a href="https://github.moeyy.xyz/" target="_blank" rel="noopener">https://github.moeyy.xyz/</a></li><li><a href="https://ghproxy.cn/" target="_blank" rel="noopener">https://ghproxy.cn/</a></li><li><a href="https://gh.api.99988866.xyz/" target="_blank" rel="noopener">https://gh.api.99988866.xyz/</a></li><li><a href="https://ghp.ci/" target="_blank" rel="noopener">https://ghp.ci/</a></li></ul>
+<blockquote><p>加速链接仅推荐访问GitHub受限的用户使用，如果你的网络可以流畅访问GitHub，建议直接使用原始链接。</p></blockquote>
+<h2>数据来源</h2>
+<ul><li><a href="https://www.sixyin.com/" target="_blank" rel="noopener">SixYin</a></li><li><a href="https://github.com/Huibq/keep-alive/" target="_blank" rel="noopener">Huibq/keep-alive</a></li><li><a href="https://www.lxmusic.cc/" target="_blank" rel="noopener">LX</a></li><li><a href="https://github.com/lxmusics/lx-music-api-server" target="_blank" rel="noopener">ikun</a></li></ul>
+<h2>项目地址</h2>
+<ul><li><a href="https://github.com/lyswhut/lx-music-desktop" target="_blank" rel="noopener">lx-music-desktop</a></li><li><a href="https://github.com/lyswhut/lx-music-mobile" target="_blank" rel="noopener">lx-music-mobile</a></li><li><a href="https://github.com/lyswhut/lx-music-sync-server" target="_blank" rel="noopener">lx-music-sync-server</a></li><li><a href="https://github.com/any-listen/any-listen" target="_blank" rel="noopener">any-listen</a></li></ul>
+</main>
+</body>
+</html>
