@@ -69,7 +69,7 @@ lx-music-source
     平台支持: KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌
     加速链接: https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js
     原始链接: https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js
-
+x's
 14. aya (1.0.2)
     平台支持: KW ✅ / KG ❌ / QQ ❌ / NE ✅ / MG ❌
     加速链接: https://ghproxy.net/raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js

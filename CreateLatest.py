@@ -7,16 +7,16 @@ from pathlib import Path
 # 最新版本号映射（覆盖当前仓库全部可用音源目录）
 VERSIONS: dict[str, str] = {
     'animemusic': '3.0.1',
-    'anni': '5',
+    'anni': '7',
     'aya': '1.0.2',
     'feichangdao': '5',
-    'fish': '1.9.0',
+    'fish': '1.10.0',
     'gdstudio': '1.0.1',
     'heimusic': '2.2.2-261031-fix',
     'helloworld': '260925',
     'jiexiang': '2.3.0',
     'kxh': '1.7.17',
-    'lx': '8',
+    'lx': '9',
     'molan': '2.3.0',
     'nianxin': '1.0.1',
     'qingliang': '2.1.0',
@@ -26,8 +26,9 @@ VERSIONS: dict[str, str] = {
     'tongyi': '1.0.0',
     'wendingban': '1.0.3',
     'xigua': '1.40',
-    'xinghai': '3.2.22',
+    'xinghai': '3.2.23',
     'yuningxi': '1.2.2',
+    'doubao': '11.11'
 }
 
 
